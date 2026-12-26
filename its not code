@@ -1,0 +1,27 @@
+# Python Password Strength Checker
+
+## About
+A beginner-friendly Python project that checks password strength based on five security criteria.
+
+## Features
+- Checks minimum 8 characters.
+- Checks uppercase letters.
+- Checks lowercase letters.
+- Checks numbers.
+- Checks special characters.
+- Classifies passwords as Weak, Moderate, or Strong.
+
+## Technology Used
+- Python
+
+## How to Run
+1. Download `password_checker.py`.
+2. Open a terminal.
+3. Run:
+
+```bash
+python password_checker.py
+```
+
+## Author
+B. Someswarnadh
